@@ -33,6 +33,8 @@ public class MainActivity extends Activity {
 
         web = new WebView(this);
         WebSettings s = web.getSettings();
+       s.setAllowFileAccessFromFileURLs(true);
+        s.setAllowUniversalAccessFromFileURLs(true);
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
         s.setMediaPlaybackRequiresUserGesture(false);
