@@ -1,6 +1,9 @@
 package ai.venice.rebote;
 
 import android.app.Activity;
+import android.util.Log;
+import android.webkit.ConsoleMessage;
+import android.webkit.WebChromeClient;
 import android.content.Context;
 import android.database.ContentObserver;
 import android.media.AudioManager;
