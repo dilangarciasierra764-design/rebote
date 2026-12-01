@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Rebote" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#08080F</item>
+        <item name="android:navigationBarColor">#08080F</item>
+        <item name="android:windowBackground">#08080F</item>
+    </style>
+</resources>
